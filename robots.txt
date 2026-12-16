@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heitorferreira.adv.br/sitemap.xml
